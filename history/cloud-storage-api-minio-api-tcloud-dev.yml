@@ -1,7 +1,7 @@
 url: https://minio-api.tcloud.dev/minio/health/live
 status: up
 code: 200
-responseTime: 242
-lastUpdated: 2026-11-30T03:52:19.321Z
+responseTime: 150
+lastUpdated: 2026-12-01T11:23:09.749Z
 startTime: 2023-08-18T06:41:26.000Z
 generator: Upptime <https://github.com/upptime/upptime>
